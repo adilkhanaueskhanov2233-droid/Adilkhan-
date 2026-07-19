@@ -73,9 +73,9 @@
 
 > Заполните этот блок своими контактами (email, Telegram, LinkedIn и т.д.)
 
-- ✉️ Email: `your-email@example.com`
-- 💬 Telegram: `@your_telegram`
-- 🌐 Портфолио: `your-portfolio-link`
+- ✉️ Email: a7352233@gmail.com
+- 💬 Telegram: @Jurtinbalasy
+
 
 <br/>
 
